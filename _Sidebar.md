@@ -6,6 +6,6 @@ Mausbrand objects
 - [[Home]]
 
 ### [[API Reference]]
-* JS
-  * [Cookie]([JS] Cookie )
-  * [Scroll]([JS] Scroll )
+* [[JS]]
+  * [Cookie](https://github.com/mausbrand/objects/wiki/%5BJS%5D-Cookie)
+  * [Scroll](https://github.com/mausbrand/objects/wiki/%5BJS%5D-Scroll)
