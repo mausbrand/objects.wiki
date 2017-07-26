@@ -1,6 +1,6 @@
 Welcome to the objects wiki!
 
-*Object* is a collection of often used code snippets.
+**Objects** is a collection of often used code snippets.
 
 
 ## Usage
