@@ -6,5 +6,6 @@ Mausbrand objects
 - [[Home]]
 
 ### [[API Reference]]
-* [[Cookie]]
-* [[Scroll]]
+* JS
+  * [Cookie]([JS] Cookie )
+  * [Scroll]([JS] Scroll )
